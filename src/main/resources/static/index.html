@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>DevOps Java Demo</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>DevOps Java Demo</h1>
+    <p>Built with Maven, tested with JUnit, deployed by Jenkins and Docker.</p>
+  </header>
+
+  <main>
+    <section class="card">
+      <h2>Status</h2>
+      <p>Health: <span id="health" class="badge">checking...</span></p>
+      <p>Version: <span id="version">-</span></p>
+    </section>
+
+    <section class="card">
+      <h2>Calculator</h2>
+      <div class="row">
+        <input type="number" id="a" placeholder="A" value="10">
+        <select id="op">
+          <option value="add">+</option>
+          <option value="subtract">-</option>
+          <option value="multiply">×</option>
+          <option value="divide">÷</option>
+        </select>
+        <input type="number" id="b" placeholder="B" value="5">
+        <button id="calc">Calculate</button>
+      </div>
+      <p class="result">Result: <strong id="result">-</strong></p>
+    </section>
+
+    <section class="card">
+      <h2>Pipeline</h2>
+      <ol class="pipeline">
+        <li>Checkout</li>
+        <li>Build</li>
+        <li>Test</li>
+        <li>Package</li>
+        <li>Docker Build</li>
+        <li>Deploy</li>
+      </ol>
+    </section>
+  </main>
+
+  <footer>Practice project for DevOps and Jenkins</footer>
+  <script src="app.js"></script>
+</body>
+</html>
